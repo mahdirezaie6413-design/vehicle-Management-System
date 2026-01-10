@@ -11,6 +11,8 @@ public class Main {
         Vehicle truck = new Truck("Volvo", 2018, 12.5, 6);
 
         car.setDriver(driver1);
+
+
         motorcycle.setDriver(driver2);
         truck.setDriver(driver3);
 
